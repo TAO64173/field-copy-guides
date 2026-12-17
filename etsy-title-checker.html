@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Etsy Title Checker (Free) | Field Copy Guides</title>
+<meta name="description" content="Free Etsy title checker: repeated words, character and word count, and missing material, occasion, and recipient signals in your listing title.">
+<link rel="canonical" href="https://field-copy-guides.vercel.app/etsy-title-checker.html">
+<meta property="og:title" content="Etsy Title Checker (Free) | Field Copy Guides">
+<meta property="og:description" content="Free Etsy title checker: repeated words, character and word count, and missing material, occasion, and recipient signals in your listing title.">
+<meta property="og:type" content="article">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Etsy Title Checker","description":"Free Etsy title checker: repeated words, character and word count, and missing material, occasion, and recipient signals.","applicationCategory":"BusinessApplication","operatingSystem":"Web","url":"https://field-copy-guides.vercel.app/etsy-title-checker.html","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="index.html">Field <span>Copy</span> Guides</a>
+<nav class="site-nav"><a href="index.html">Home</a><a href="guest-message-generator.html">Guest Message Generator</a><a href="etsy-title-checker.html">Etsy Title Checker</a><a href="about.html">About / How we work</a></nav>
+</div></header>
+<main>
+<p class="disclosure">Disclosure: Field Copy Guides sells copywriting packs described on this site. We are not affiliated with Airbnb or Etsy; Airbnb and Etsy are trademarks of their respective owners. Nothing here promises rankings, bookings, or sales.</p>
+<h1>Etsy Title Checker</h1>
+<p class="meta">Free tool · runs in your browser · nothing you paste is sent or stored</p>
+<p class="lede">Paste a listing title to check repeated words, length, and whether it names material, occasion, and recipient — the signals higher-priced buyers search for. Background: <a href="etsy-title-keyword-stuffing.html">why keyword stuffing wastes your title</a>.</p>
+<div class="toolbox">
+<label for="title">Listing title</label>
+<textarea id="title" placeholder="e.g. Handmade Ceramic Mug, Speckled Stoneware Coffee Mug, Gift for Mom"></textarea>
+<div class="btn-row"><button class="btn" id="check" type="button">Check title</button></div>
+<div class="result" id="out">Your check will appear here.</div>
+</div>
+<h2>What it checks</h2>
+<ul><li><strong>Repeated words</strong> — a repeat adds no new search match; freed characters can hold material, size, occasion, or recipient.</li>
+<li><strong>Length</strong> — titles are capped at 140 characters and Etsy guidance favors shorter, readable titles (confirm current limits in Etsy's official Seller Handbook; each tag is capped at 20 characters).</li>
+<li><strong>Buyer signals</strong> — material words, occasion words, and recipient words that help the right buyer confirm it is for them.</li></ul>
+<p>Next step after the title: <a href="etsy-13-tags.html">how to use all 13 tags</a> and <a href="etsy-views-but-no-sales.html">why listings get views but no sales</a>.</p>
+<div class="callout"><h2>Want it rewritten for you?</h2><p>The rewrite pack covers title, all 13 tags, and description opening for 5 listings, with a "why this changed" note per listing — $59, delivered as a document, no shop login. <a href="https://www.creem.io/product/prod_7TAVae0lc4PUhIlH015tXv">Get the rewrite pack — $59 for 5 listings</a>.</p></div>
+<script>
+var STOP={a:1,an:1,the:1,for:1,and:1,or:1,of:1,to:1,in:1,on:1,with:1,by:1,your:1};
+var MATERIAL=['ceramic','stoneware','porcelain','wood','wooden','oak','walnut','leather','linen','cotton','wool','silk','silver','gold','brass','copper','glass','resin','clay','paper','canvas','metal','steel','bamboo','marble','velvet'];
+var OCCASION=['wedding','birthday','christmas','anniversary','baby','shower','housewarming','valentine','mothers','fathers','graduation','engagement','holiday','gift'];
+var RECIPIENT=['mom','mother','dad','father','wife','husband','bride','groom','baby','kids','teacher','friend','sister','brother','grandma','women','men','her','him','couple'];
+function checkTitle(raw){
+ var title=(raw||'').trim();
+ var words=title.toLowerCase().replace(/[^a-z0-9\s-]/g,' ').split(/\s+/).filter(Boolean);
+ var counts={},repeats=[];
+ words.forEach(function(w){if(!STOP[w])counts[w]=(counts[w]||0)+1;});
+ Object.keys(counts).forEach(function(w){if(counts[w]>1)repeats.push(w+' x'+counts[w]);});
+ function has(list){return list.some(function(w){return words.indexOf(w)>=0;});}
+ var score=100,notes=[];
+ if(!title){return {score:0,notes:['Paste a title first.'],repeats:[],chars:0,words:0};}
+ if(repeats.length){score-=repeats.length*12;notes.push('Repeated words: '+repeats.join(', ')+'. Each repeat is the same search match counted once — delete repeats and use the space for material, size, occasion, or recipient.');}
+ else notes.push('No repeated words. Good.');
+ if(title.length>140){score-=20;notes.push('Over 140 characters ('+title.length+') — above the title cap.');}
+ else if(words.length>15){score-=10;notes.push(words.length+' words. Etsy guidance favors shorter, readable titles (under about 15 words); move extra phrases into tags.');}
+ else notes.push('Length OK: '+title.length+' characters, '+words.length+' words.');
+ if(has(MATERIAL))notes.push('Material named. Good for buyer confirmation.');else{score-=12;notes.push('No material word found (ceramic, leather, linen...). Higher-priced buyers search and confirm by material.');}
+ if(has(OCCASION))notes.push('Occasion/gift signal present.');else{score-=8;notes.push('No occasion or gift signal (wedding, birthday, gift...). Add one if buyers gift this item.');}
+ if(has(RECIPIENT))notes.push('Recipient named. Good — broad titles get wrong-buyer clicks.');else{score-=8;notes.push('No recipient named (mom, bride, teacher...). Naming who it is for cuts wrong-buyer clicks.');}
+ if(score<0)score=0;
+ return {score:score,notes:notes,repeats:repeats,chars:title.length,words:words.length};
+}
+document.getElementById('check').addEventListener('click',function(){
+ var r=checkTitle(document.getElementById('title').value);
+ document.getElementById('out').innerHTML='<span class="score">'+r.score+'/100</span>\n'+r.notes.map(function(n){return '• '+n;}).join('\n');
+});
+</script>
+
+</main>
+<footer class="site-footer"><div class="wrap">
+<nav><a href="index.html">Home</a><a href="guest-message-generator.html">Guest Message Generator</a><a href="etsy-title-checker.html">Etsy Title Checker</a><a href="about.html">About / How we work</a></nav>
+<p>Disclosure: Field Copy Guides sells copywriting packs described on this site. We are not affiliated with Airbnb or Etsy; Airbnb and Etsy are trademarks of their respective owners. Nothing here promises rankings, bookings, or sales.</p>
+<p>Last updated December 17, 2026.</p>
+</div></footer>
+</body>
+</html>

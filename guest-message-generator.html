@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guest Message Template Generator (Free) | Field Copy Guides</title>
+<meta name="description" content="Free Airbnb guest message templates: pick a scenario, fill in property details, copy a ready-to-send message. Inquiry, pre-arrival, checkout, review request and more.">
+<link rel="canonical" href="https://field-copy-guides.vercel.app/guest-message-generator.html">
+<meta property="og:title" content="Guest Message Template Generator (Free) | Field Copy Guides">
+<meta property="og:description" content="Free Airbnb guest message templates: pick a scenario, fill in property details, copy a ready-to-send message. Inquiry, pre-arrival, checkout, review request and more.">
+<meta property="og:type" content="article">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Guest Message Template Generator","description":"Free Airbnb guest message templates: pick a scenario, fill in property details, copy a ready-to-send message.","applicationCategory":"BusinessApplication","operatingSystem":"Web","url":"https://field-copy-guides.vercel.app/guest-message-generator.html","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="index.html">Field <span>Copy</span> Guides</a>
+<nav class="site-nav"><a href="index.html">Home</a><a href="guest-message-generator.html">Guest Message Generator</a><a href="etsy-title-checker.html">Etsy Title Checker</a><a href="about.html">About / How we work</a></nav>
+</div></header>
+<main>
+<p class="disclosure">Disclosure: Field Copy Guides sells copywriting packs described on this site. We are not affiliated with Airbnb or Etsy; Airbnb and Etsy are trademarks of their respective owners. Nothing here promises rankings, bookings, or sales.</p>
+<h1>Guest Message Template Generator</h1>
+<p class="meta">Free tool · runs in your browser · nothing you type is sent or stored</p>
+<p class="lede">Pick a scenario, fill in your property details, and copy a ready-to-send guest message. One free template per scenario — the full 50-template library is in the <a href="index.html#pack-details">copy pack</a>.</p>
+<div class="toolbox">
+<label for="scenario">Scenario</label>
+<select id="scenario">
+<option value="inquiry">Inquiry reply</option>
+<option value="confirmation">Booking confirmation</option>
+<option value="prearrival">Pre-arrival instructions</option>
+<option value="early">Early check-in offer</option>
+<option value="midstay">Mid-stay check-in</option>
+<option value="checkout">Checkout reminder</option>
+<option value="review">Review request</option>
+<option value="reviewreply">Review reply (positive)</option>
+</select>
+<label for="guest">Guest first name</label><input id="guest" placeholder="Alex">
+<label for="property">Property name</label><input id="property" placeholder="Maple Street Loft">
+<label for="checkin">Check-in time</label><input id="checkin" placeholder="3:00 PM">
+<label for="checkout">Checkout time</label><input id="checkout" placeholder="11:00 AM">
+<label for="parking">Parking</label><input id="parking" placeholder="one car in the driveway">
+<label for="wifi">Wi-Fi network / password</label><input id="wifi" placeholder="MapleLoft / welcome2026">
+<div class="btn-row"><button class="btn" id="gen" type="button">Generate message</button>
+<button class="btn secondary" id="copy" type="button">Copy</button></div>
+<div class="result" id="out">Your message will appear here.</div>
+</div>
+<h2>How to use it</h2>
+<p>Answer the guest's specific question first, then paste the template. Read it out loud once — if it sounds like a host rather than a call center, send it. Background: <a href="airbnb-guest-message-templates.html">how to build a full template library</a> and <a href="why-guests-keep-asking-the-same-questions.html">why guests keep asking the same questions</a>.</p>
+<div class="callout"><h2>Need all 50?</h2><p>The copy pack includes 50 templates (including noise reminders, damage conversations, and mixed/unfair review replies), listing rewrites, and review-reply sets — $79 for one property set, $179 for three. <a href="https://www.creem.io/product/prod_793cvnrARrlSKP42KUdXIk">Get the copy pack — $79</a> (one property set; <a href="https://www.creem.io/product/prod_7l2bdqtkZPVSLXSMYOwWvi">$179 for three sets</a>).</p></div>
+<script>
+function val(id,fallback){var v=document.getElementById(id).value.trim();return v||fallback;}
+var TEMPLATES={
+inquiry:function(f){return "Hi "+f.guest+", thanks for asking about "+f.property+"! Happy to help — what would you like to know? The essentials: check-in from "+f.checkin+", parking for "+f.parking+", and fast Wi-Fi throughout. If the dates work for you, we'd love to host you.";},
+confirmation:function(f){return "Hi "+f.guest+", you're booked at "+f.property+" — looking forward to hosting you! Check-in is from "+f.checkin+" and checkout by "+f.checkout+". I'll send access details and parking info 48 hours before arrival. Anything you need in the meantime, just message me here.";},
+prearrival:function(f){return "Hi "+f.guest+", almost time for "+f.property+"! Check-in from "+f.checkin+". Parking: "+f.parking+". Wi-Fi: "+f.wifi+". Checkout is "+f.checkout+" on your last day. If anything comes up during your stay, message me here and I'll sort it quickly. Safe travels!";},
+early:function(f){return "Hi "+f.guest+", good news — "+f.property+" will be ready a little early, so you're welcome to check in before "+f.checkin+" if that helps your plans. Just let me know your rough arrival time so I can make sure everything's set.";},
+midstay:function(f){return "Hi "+f.guest+", just checking in — hope you're settling in well at "+f.property+". Everything working as expected? If you need anything (extra towels, local tips, a later checkout), reply here and I'll take care of it.";},
+checkout:function(f){return "Hi "+f.guest+", hope you had a great stay at "+f.property+"! Checkout is "+f.checkout+" today. A quick tidy and locking up on your way out is all we ask. Safe travels home — we'd love to host you again.";},
+review:function(f){return "Hi "+f.guest+", thanks again for staying at "+f.property+"! If you have a minute, a review really helps small hosts like us — and helps future guests know what to expect. Either way, thanks for being a great guest.";},
+reviewreply:function(f){return "Thank you, "+f.guest+"! We're so glad "+f.property+" worked well for your trip. You'd be welcome back any time — just message us before booking next time and we'll take care of you.";}
+};
+function generate(){
+ var f={guest:val('guest','there'),property:val('property','our place'),checkin:val('checkin','3:00 PM'),checkout:val('checkout','11:00 AM'),parking:val('parking','one car in the driveway'),wifi:val('wifi','see the welcome card')};
+ var s=document.getElementById('scenario').value;
+ document.getElementById('out').textContent=TEMPLATES[s](f);
+}
+document.getElementById('gen').addEventListener('click',generate);
+document.getElementById('copy').addEventListener('click',function(){
+ var t=document.getElementById('out').textContent;
+ if(navigator.clipboard){navigator.clipboard.writeText(t);}
+});
+</script>
+
+</main>
+<footer class="site-footer"><div class="wrap">
+<nav><a href="index.html">Home</a><a href="guest-message-generator.html">Guest Message Generator</a><a href="etsy-title-checker.html">Etsy Title Checker</a><a href="about.html">About / How we work</a></nav>
+<p>Disclosure: Field Copy Guides sells copywriting packs described on this site. We are not affiliated with Airbnb or Etsy; Airbnb and Etsy are trademarks of their respective owners. Nothing here promises rankings, bookings, or sales.</p>
+<p>Last updated December 17, 2026.</p>
+</div></footer>
+</body>
+</html>
