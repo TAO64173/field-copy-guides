@@ -1,0 +1,26 @@
+# Field Copy Guides
+
+> Copywriting guides, free tools, and done-for-you copy packs for short-term rental hosts/property managers ($79 single property, $179 three properties) and Etsy sellers ($59). Not affiliated with Airbnb or Etsy; no ranking, booking, or sales promises.
+
+## Tools
+
+- [Guest message generator](https://field-copy-guides.vercel.app/guest-message-generator.html): Generate guest messages for common hosting scenarios.
+- [Etsy title checker](https://field-copy-guides.vercel.app/etsy-title-checker.html): Check an Etsy listing title for stuffing and clarity issues.
+
+## Short-term rental guides
+
+- [Airbnb guest message templates](https://field-copy-guides.vercel.app/airbnb-guest-message-templates.html): Templates for check-in, house rules, and checkout messages.
+- [Why guests keep asking the same questions](https://field-copy-guides.vercel.app/why-guests-keep-asking-the-same-questions.html): Fixing listing copy so guests stop asking.
+- [How to write an Airbnb listing description](https://field-copy-guides.vercel.app/how-to-write-airbnb-listing-description.html): Listing description structure that answers guest questions.
+- [Airbnb review response templates](https://field-copy-guides.vercel.app/airbnb-review-response-templates.html): Responding to guest reviews.
+- [Respond to a negative review without sounding defensive](https://field-copy-guides.vercel.app/respond-to-negative-airbnb-review-without-sounding-defensive.html)
+- [Respond to a cleanliness complaint](https://field-copy-guides.vercel.app/respond-to-cleanliness-complaint-airbnb-review.html)
+- [Respond to an unfair or retaliatory review](https://field-copy-guides.vercel.app/respond-to-unfair-retaliatory-review-property-manager.html)
+
+## Etsy guides
+
+- [Etsy views but no sales](https://field-copy-guides.vercel.app/etsy-views-but-no-sales.html): Diagnosing traffic that does not convert.
+- [Etsy 13 tags](https://field-copy-guides.vercel.app/etsy-13-tags.html): Using all 13 tag slots well.
+- [Etsy title keyword stuffing](https://field-copy-guides.vercel.app/etsy-title-keyword-stuffing.html): Why stuffed titles hurt.
+- [Etsy title too long?](https://field-copy-guides.vercel.app/etsy-title-too-long.html): What Etsy's own guidance says about title length.
+- [About](https://field-copy-guides.vercel.app/about.html)
