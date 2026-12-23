@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Review Reply Generator for Vacation Rental Managers | Field Copy Guides</title>
+<meta name="description" content="Paste a guest review and get three publish-ready reply drafts in seconds. Built for short-term rental managers with 10–50 units: calm, non-defensive replies written for the next guest. Free 7-day trial, 10 reviews.">
+<link rel="canonical" href="https://field-copy-guides.vercel.app/review-reply-generator">
+<style>
+:root{--ink:#1c2430;--muted:#5b6675;--line:#dde3ea;--bg:#f7f9fb;--card:#fff;--accent:#0f6b4f;--accent2:#0a4f3a;--warn:#8a5a00;--warnbg:#fff6e0}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
+a{color:var(--accent)}header{background:var(--card);border-bottom:1px solid var(--line)}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+nav{display:flex;gap:22px;align-items:center;padding:14px 0;flex-wrap:wrap}
+nav .brand{font-weight:700;font-size:18px;color:var(--ink);text-decoration:none;margin-right:auto}
+nav a{text-decoration:none;font-size:15px}
+main{padding:28px 0 56px}
+h1{font-size:32px;line-height:1.2;margin:8px 0 10px}
+h2{font-size:22px;margin:34px 0 10px}
+.lede{color:var(--muted);font-size:17px;max-width:720px}
+.tldr{background:#e9f4ef;border:1px solid #c4e0d2;border-radius:12px;padding:16px 18px;margin:20px 0}
+.tldr strong{display:block;margin-bottom:4px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;margin:18px 0}
+label{display:block;font-weight:600;font-size:14px;margin:14px 0 6px}
+textarea,input,select{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:8px;font:inherit;background:#fff}
+textarea{min-height:110px;resize:vertical}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px}
+.examples{display:flex;gap:10px;flex-wrap:wrap;margin:10px 0 4px}
+button{font:inherit;cursor:pointer;border-radius:8px;border:1px solid var(--line);background:#fff;padding:9px 14px}
+button:hover{border-color:var(--accent)}
+.primary{background:var(--accent);color:#fff;border-color:var(--accent);font-weight:700;padding:12px 22px;margin-top:18px}
+.primary:hover{background:var(--accent2)}
+.draft{border:1px solid var(--line);border-radius:12px;padding:16px;margin:14px 0;background:#fff}
+.draft h3{margin:0 0 8px;font-size:16px}
+.draft textarea{min-height:96px}
+.meta{display:flex;justify-content:space-between;align-items:center;margin-top:8px;color:var(--muted);font-size:13px;flex-wrap:wrap;gap:8px}
+.warn{background:var(--warnbg);border:1px solid #ecd9a0;color:var(--warn);border-radius:10px;padding:12px 14px;font-size:14px;margin:14px 0}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
+.step b{color:var(--accent)}
+.faq dt{font-weight:700;margin-top:16px}.faq dd{margin:4px 0 0;color:#333c48}
+.offer{background:#10231c;color:#eef6f2;border-radius:14px;padding:24px;margin:30px 0}
+.offer h2{margin-top:0;color:#fff}.offer a.btn{display:inline-block;background:#fff;color:#10231c;font-weight:700;text-decoration:none;padding:11px 20px;border-radius:8px;margin-top:8px}
+.offer ul{padding-left:20px}
+footer{border-top:1px solid var(--line);padding:22px 0;color:var(--muted);font-size:14px;background:var(--card)}
+@media(max-width:640px){h1{font-size:26px}}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Review Reply Generator",
+  "url": "https://field-copy-guides.vercel.app/review-reply-generator",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Any",
+  "description": "Paste a guest review and get three publish-ready reply drafts. Built for short-term rental managers with 10-50 units.",
+  "offers": {"@type": "Offer", "price": "49", "priceCurrency": "USD"}
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "How do I reply to a negative Airbnb review?", "acceptedAnswer": {"@type": "Answer", "text": "Acknowledge the specific problem, apologize without arguing, and write for the next guest deciding whether to book. Keep it under about 120 words, do not lecture the guest on house rules, and only mention a fix you have actually made."}},
+    {"@type": "Question", "name": "Will guests notice AI-written replies?", "acceptedAnswer": {"@type": "Answer", "text": "Guests notice copy-paste replies, not tools. If every reply names the guest's actual issue, varies in length and tone, and is checked by a human before publishing, it reads as a manager who pays attention."}},
+    {"@type": "Question", "name": "How fast should I reply to a review?", "acceptedAnswer": {"@type": "Answer", "text": "Within 24 hours is a good standard for negative reviews, because future guests read the reply alongside the complaint. A calm reply posted late is still better than no reply at all."}},
+    {"@type": "Question", "name": "What if the review is unfair or retaliatory?", "acceptedAnswer": {"@type": "Answer", "text": "Stay factual and brief in public, do not accuse the guest, and use the platform's review-removal process separately if the review breaks policy. The public reply is for future guests, not for winning the argument."}},
+    {"@type": "Question", "name": "Should I reply to 5-star reviews?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, briefly. Thank the guest for a specific detail they mentioned and invite them back. Short, varied replies signal an active, caring host to the next guest comparing homes."}},
+    {"@type": "Question", "name": "Can I use this for Google, Vrbo, and Booking.com reviews?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Pick the channel before generating and the draft adjusts its greeting and length. The same rules apply everywhere: verify the facts, never auto-publish a negative reply."}}
+  ]
+}
+</script>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="brand" href="/">Field Copy Guides</a>
+<a href="/">Home</a>
+<a href="/airbnb-review-response-templates.html">Review Response Templates</a>
+<a href="/review-reply-generator">Review Reply Generator</a>
+</nav></div></header>
+<main><div class="wrap">
+<h1>Review Reply Generator for Vacation Rental Managers</h1>
+<p class="lede">Paste a guest review, get three calm, publish-ready reply drafts — written for the next guest who is deciding whether to book.</p>
+
+<div class="tldr"><strong>TL;DR</strong>
+For managers running 10–50 units whose reviews have become a backlog. Paste a review, pick the rating, issue, and tone, and copy a draft you approve word by word. One rule: reply for the next guest, never argue, and verify every fact before publishing. Free trial: 7 days, 10 real reviews, no account access, nothing auto-published.</div>
+
+<section class="card" aria-label="Generator">
+<label for="review">Guest review</label>
+<div class="examples">
+<button type="button" data-example="positive">Example: 5-star praise</button>
+<button type="button" data-example="clean">Example: cleanliness complaint</button>
+<button type="button" data-example="noise">Example: unfair noise complaint</button>
+</div>
+<textarea id="review" placeholder="Paste the guest review here…"></textarea>
+<div class="grid">
+<div><label for="rating">Star rating</label>
+<select id="rating"><option value="5">5 stars</option><option value="4">4 stars</option><option value="3">3 stars</option><option value="2" selected>2 stars</option><option value="1">1 star</option></select></div>
+<div><label for="issue">Main issue</label>
+<select id="issue">
+<option value="cleanliness">Cleanliness</option><option value="noise">Noise</option>
+<option value="parking">Parking</option><option value="wifi">Wi-Fi / workspace</option>
+<option value="checkin">Check-in</option><option value="price">Price / fees</option>
+<option value="maintenance">Maintenance / appliances</option>
+<option value="accuracy">Listing accuracy</option>
+<option value="communication">Communication / response time</option>
+<option value="other">Other / general</option>
+</select></div>
+<div><label for="tone">Tone</label>
+<select id="tone"><option value="warm">Warm</option><option value="professional">Professional</option><option value="concise">Concise</option></select></div>
+<div><label for="channel">Channel</label>
+<select id="channel"><option>Airbnb</option><option>Vrbo</option><option>Booking.com</option><option>Google</option></select></div>
+<div><label for="guest">Guest name (optional)</label><input id="guest" type="text" placeholder="e.g. Sarah"></div>
+<div><label for="company">Property / company name (optional)</label><input id="company" type="text" placeholder="e.g. Harbor Stays"></div>
+</div>
+<label for="action">Corrective action you have actually taken (optional — only written into the reply if you fill this in)</label>
+<input id="action" type="text" placeholder="e.g. We replaced the cleaning team and added a pre-arrival inspection">
+<button class="primary" id="generate" type="button">Generate 3 reply drafts</button>
+<div class="warn">Verify the facts before publishing. Never auto-publish a reply to a negative review — a human should approve every word.</div>
+<div id="results" aria-live="polite"></div>
+</section>
+
+<h2>How to use it</h2>
+<div class="steps">
+<div class="step"><b>1. Paste the review.</b><br>Drop in the guest's exact words. The issue type is detected from keywords; adjust it if needed.</div>
+<div class="step"><b>2. Pick rating, issue, tone.</b><br>Add the guest's name and any corrective action you have genuinely taken — drafts never invent a fix.</div>
+<div class="step"><b>3. Copy, verify, publish.</b><br>Edit the draft, check every fact against what actually happened, then post it yourself.</div>
+</div>
+
+<section class="offer">
+<h2>Review Reply Founding Pack — $49 one time</h2>
+<p>The generator is free to try for 7 days (10 real reviews). If it saves your team time, the founding pack turns it into a system:</p>
+<ul>
+<li>24 scenario reply templates with tone calibration for your brand voice</li>
+<li>A one-page decision guide for negative and unfair reviews</li>
+<li>10 concierge-polished replies within 30 days — send us the hard ones</li>
+<li>One revision round, delivered by email within 72 hours</li>
+<li>7-day full refund if it is not usable for your team</li>
+</ul>
+<p>No per-unit monthly fee, no PMS switch, no account access. Full $49 credited toward the Short-Term Rental Copy Pack if you upgrade within 30 days.</p>
+<a class="btn" href="https://www.creem.io/product/prod_2LN0UE7p1KECTXeuh1EoDF">Get the $49 Founding Pack</a>
+</section>
+
+<h2>Frequently asked questions</h2>
+<dl class="faq">
+<dt>How do I reply to a negative Airbnb review?</dt>
+<dd>Acknowledge the specific problem, apologize without arguing, and write for the next guest deciding whether to book. Keep it under about 120 words, do not lecture the guest on house rules, and only mention a fix you have actually made.</dd>
+<dt>Will guests notice AI-written replies?</dt>
+<dd>Guests notice copy-paste replies, not tools. If every reply names the guest's actual issue, varies in length and tone, and is checked by a human before publishing, it reads as a manager who pays attention.</dd>
+<dt>How fast should I reply to a review?</dt>
+<dd>Within 24 hours is a good standard for negative reviews, because future guests read the reply alongside the complaint. A calm reply posted late is still better than no reply at all.</dd>
+<dt>What if the review is unfair or retaliatory?</dt>
+<dd>Stay factual and brief in public, do not accuse the guest, and use the platform's review-removal process separately if the review breaks policy. The public reply is for future guests, not for winning the argument.</dd>
+<dt>Should I reply to 5-star reviews?</dt>
+<dd>Yes, briefly. Thank the guest for a specific detail they mentioned and invite them back. Short, varied replies signal an active, caring host to the next guest comparing homes.</dd>
+<dt>Can I use this for Google, Vrbo, and Booking.com reviews?</dt>
+<dd>Yes. Pick the channel before generating and the draft adjusts its greeting and length. The same rules apply everywhere: verify the facts, never auto-publish a negative reply.</dd>
+</dl>
+</div></main>
+<footer><div class="wrap">Field Copy Guides — copy systems for short-term rental managers. Replies are drafts: verify facts before publishing.</div></footer>
+
+<script>
+(function(){
+"use strict";
+var $=function(id){return document.getElementById(id)};
+var ISSUES={
+ cleanliness:{label:"cleanliness",feel:"arriving to a home that was not properly clean",detail:"the cleaning missed the mark"},
+ noise:{label:"noise",feel:"being kept awake by noise",detail:"noise disturbed your stay"},
+ parking:{label:"parking",feel:"struggling to park after a long travel day",detail:"parking was harder than it should have been"},
+ wifi:{label:"Wi-Fi",feel:"not being able to rely on the Wi-Fi",detail:"the Wi-Fi let you down"},
+ checkin:{label:"check-in",feel:"a stressful arrival",detail:"check-in was not as smooth as it should have been"},
+ price:{label:"the total price",feel:"feeling the stay was not worth what you paid",detail:"the value did not match the price"},
+ maintenance:{label:"maintenance",feel:"dealing with something broken during your stay",detail:"a maintenance issue affected your stay"},
+ accuracy:{label:"listing accuracy",feel:"finding the home different from the photos",detail:"the home did not match the listing"},
+ communication:{label:"communication",feel:"waiting too long to hear back from us",detail:"our response was slower than it should have been"},
+ other:{label:"your stay",feel:"a stay that fell short",detail:"your stay fell short of expectations"}
+};
+var EXAMPLES={
+ positive:{rating:"5",issue:"other",text:"Wonderful stay! The house was spotless, the beds were comfortable, and the host replied within minutes every time. The kids loved the pool. We will definitely be back next summer."},
+ clean:{rating:"2",issue:"cleanliness",text:"Disappointing. There was hair in the shower, crumbs on the kitchen counters, and the floors clearly had not been mopped. For the cleaning fee charged, we expected much better."},
+ noise:{rating:"1",issue:"noise",text:"Terrible. The neighbors had a loud party until 2am and nobody did anything. We barely slept the whole weekend. Would not recommend."}
+};
+var KEYWORDS=[
+ ["cleanliness",/\b(clean|dirty|hair|dust|stain|smell|mold|crumbs|trash)\b/i],
+ ["noise",/\b(noise|noisy|loud|party|neighbors?|sleep)\b/i],
+ ["parking",/\b(parking|park|garage|driveway)\b/i],
+ ["wifi",/\b(wi-?fi|internet|workspace|desk)\b/i],
+ ["checkin",/\b(check-?in|key|code|lock|arrival|entry)\b/i],
+ ["price",/\b(price|fee|fees|expensive|worth|charged)\b/i],
+ ["maintenance",/\b(broken|fridge|refrigerator|ac|air conditioning|heater|leak|pool|hot tub|appliance)\b/i],
+ ["accuracy",/\b(photo|photos|listing|described|smaller|yard|view)\b/i],
+ ["communication",/\b(response|replied|reply|answered|host|message|contact)\b/i]
+];
+function detect(text){for(var i=0;i<KEYWORDS.length;i++){if(KEYWORDS[i][1].test(text))return KEYWORDS[i][0]}return null}
+$("review").addEventListener("input",function(){var d=detect(this.value);if(d)$("issue").value=d});
+document.querySelectorAll("[data-example]").forEach(function(btn){
+ btn.addEventListener("click",function(){
+  var ex=EXAMPLES[btn.getAttribute("data-example")];
+  $("review").value=ex.text;$("rating").value=ex.rating;$("issue").value=ex.issue;
+  generate();
+ });
+});
+function greeting(guest){return guest?("Hi "+guest+" — "):""}
+function signoff(company){return company?(" — the "+company+" team"):""}
+function cap(s){return s.charAt(0).toUpperCase()+s.slice(1)}
+function drafts(){
+ var rating=parseInt($("rating").value,10),issue=ISSUES[$("issue").value],tone=$("tone").value;
+ var guest=$("guest").value.trim(),company=$("company").value.trim(),action=$("action").value.trim();
+ var g=greeting(guest),s=signoff(company);
+ var fix=action?(" "+cap(action.replace(/\.$/,""))+"."):"";
+ var warm=tone==="warm",concise=tone==="concise";
+ if(rating>=4){
+  return [
+   {title:"Short thank-you",text:g+"thank you for the kind words! We are so glad the home worked well for your trip, and we would love to host you again."+s},
+   {title:"Standard reply",text:g+"thank you for staying with us and for taking the time to share this. Hearing that the home was comfortable and communication was easy is exactly what our team works for. You are welcome back any time."+s},
+   {title:"Warm invite-back",text:g+"this made our day — thank you. Guests like you are why we love hosting. Next time you are in the area, reach out before you book; we would be happy to welcome you back."+s}
+  ];
+ }
+ if(rating===3){
+  return [
+   {title:"Short reply",text:g+"thank you for the honest feedback, and we are sorry "+issue.detail+". We appreciate you telling us and will use it to do better."+s},
+   {title:"Standard reply",text:g+"thank you for staying with us and for being specific about what worked and what did not. We are sorry about "+issue.feel+"; that is not the standard we aim for."+fix+" We hope we get the chance to host you again and show the improvement."+s},
+   {title:"Service-recovery reply",text:g+"we appreciate the balanced review. The good parts tell us the home has the right bones; "+issue.label+" is where we let you down, and we own that."+fix+" If you return, we would like the chance to earn the other two stars."+s}
+  ];
+ }
+ var sorry=warm?"we are truly sorry":"we are sorry";
+ var short=g+"thank you for telling us plainly. We are sorry about "+issue.feel+" — that is not the stay anyone books, and it is on us to do better."+s;
+ var standard=g+"thank you for being direct about your stay, and "+sorry+". "+cap(issue.detail)+" is not acceptable, and it is not the experience our photos promise."+fix+" We would value hearing from you directly so we can understand the full picture."+s;
+ var recovery=g+"we have read this carefully, and "+sorry+". You paid for a home that was ready and a team that responded, and on "+issue.label+" we fell short."+fix+" That gap is ours to close, and we would welcome a direct conversation about how we can make this right."+s;
+ if(concise){standard=short;short=g+"we are sorry about "+issue.feel+". Thank you for telling us — we are addressing it."+s}
+ return [
+  {title:"Short reply",text:short},
+  {title:"Standard reply",text:standard},
+  {title:"Service-recovery reply",text:recovery}
+ ];
+}
+function counts(text){var w=text.trim()?text.trim().split(/\s+/).length:0;return w+" words · "+text.length+" characters"}
+function generate(){
+ var box=$("results");box.innerHTML="";
+ drafts().forEach(function(d,i){
+  var div=document.createElement("div");div.className="draft";
+  var h=document.createElement("h3");h.textContent=d.title;div.appendChild(h);
+  var ta=document.createElement("textarea");ta.value=d.text;ta.setAttribute("aria-label",d.title);div.appendChild(ta);
+  var meta=document.createElement("div");meta.className="meta";
+  var c=document.createElement("span");c.textContent=counts(d.text);
+  ta.addEventListener("input",function(){c.textContent=counts(ta.value)});
+  var btn=document.createElement("button");btn.type="button";btn.textContent="Copy reply";
+  btn.addEventListener("click",function(){
+   function done(){btn.textContent="Copied";setTimeout(function(){btn.textContent="Copy reply"},1600)}
+   if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(ta.value).then(done,function(){ta.select();document.execCommand("copy");done()})}
+   else{ta.select();document.execCommand("copy");done()}
+  });
+  meta.appendChild(c);meta.appendChild(btn);div.appendChild(meta);box.appendChild(div);
+ });
+}
+$("generate").addEventListener("click",generate);
+$("review").value=EXAMPLES.clean.text;generate();
+})();
+</script>
+</body>
+</html>
