@@ -6,6 +6,7 @@
 
 - [Guest message generator](https://field-copy-guides.vercel.app/guest-message-generator.html): Generate guest messages for common hosting scenarios.
 - [Etsy title checker](https://field-copy-guides.vercel.app/etsy-title-checker.html): Check an Etsy listing title for stuffing and clarity issues.
+- [Review reply generator](https://field-copy-guides.vercel.app/review-reply-generator): Draft replies to guest reviews; free trial, $49 founding pack.
 
 ## Short-term rental guides
 
@@ -16,6 +17,7 @@
 - [Respond to a negative review without sounding defensive](https://field-copy-guides.vercel.app/respond-to-negative-airbnb-review-without-sounding-defensive.html)
 - [Respond to a cleanliness complaint](https://field-copy-guides.vercel.app/respond-to-cleanliness-complaint-airbnb-review.html)
 - [Respond to an unfair or retaliatory review](https://field-copy-guides.vercel.app/respond-to-unfair-retaliatory-review-property-manager.html)
+- [Early check-in and late checkout messages](https://field-copy-guides.vercel.app/early-check-in-late-checkout-messages.html): Copy-ready yes/no/fee/not-yet replies with exact times.
 
 ## Etsy guides
 
@@ -23,4 +25,5 @@
 - [Etsy 13 tags](https://field-copy-guides.vercel.app/etsy-13-tags.html): Using all 13 tag slots well.
 - [Etsy title keyword stuffing](https://field-copy-guides.vercel.app/etsy-title-keyword-stuffing.html): Why stuffed titles hurt.
 - [Etsy title too long?](https://field-copy-guides.vercel.app/etsy-title-too-long.html): What Etsy's own guidance says about title length.
+- [Etsy listing description first paragraph examples](https://field-copy-guides.vercel.app/etsy-listing-description-first-paragraph-examples.html): Opening-paragraph examples for Etsy listings.
 - [About](https://field-copy-guides.vercel.app/about.html)
