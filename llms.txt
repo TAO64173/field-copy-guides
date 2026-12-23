@@ -2,6 +2,10 @@
 
 > Copywriting guides, free tools, and done-for-you copy packs for short-term rental hosts/property managers ($79 single property, $179 three properties) and Etsy sellers ($59). Not affiliated with Airbnb or Etsy; no ranking, booking, or sales promises.
 
+## Core pages
+
+- [Field Copy Guides home](https://field-copy-guides.vercel.app/): Hub for the copy packs, free tools, and guides.
+
 ## Tools
 
 - [Guest message generator](https://field-copy-guides.vercel.app/guest-message-generator.html): Generate guest messages for common hosting scenarios.
