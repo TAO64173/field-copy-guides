@@ -22,6 +22,7 @@
 - [Respond to a cleanliness complaint](https://field-copy-guides.vercel.app/respond-to-cleanliness-complaint-airbnb-review.html)
 - [Respond to an unfair or retaliatory review](https://field-copy-guides.vercel.app/respond-to-unfair-retaliatory-review-property-manager.html)
 - [Early check-in and late checkout messages](https://field-copy-guides.vercel.app/early-check-in-late-checkout-messages.html): Copy-ready yes/no/fee/not-yet replies with exact times.
+- [Airbnb house rules template](https://field-copy-guides.vercel.app/airbnb-house-rules-template.html): House rules guests actually read.
 
 ## Etsy guides
 
@@ -30,4 +31,10 @@
 - [Etsy title keyword stuffing](https://field-copy-guides.vercel.app/etsy-title-keyword-stuffing.html): Why stuffed titles hurt.
 - [Etsy title too long?](https://field-copy-guides.vercel.app/etsy-title-too-long.html): What Etsy's own guidance says about title length.
 - [Etsy listing description first paragraph examples](https://field-copy-guides.vercel.app/etsy-listing-description-first-paragraph-examples.html): Opening-paragraph examples for Etsy listings.
+- [Etsy attributes vs tags](https://field-copy-guides.vercel.app/etsy-attributes-vs-tags.html): What to fill where — category attributes vs 13 tags.
+
+## Support answer consistency
+
+- [Support answer audit checklist](https://field-copy-guides.vercel.app/support-answer-audit-checklist.html): 10 questions your help center and chatbot should answer the same way; score 1 point per mismatch (0-1 healthy, 2-3 fix this month, 4+ contradictions). Done-for-you audit $79 flat, ordering opens soon.
+
 - [About](https://field-copy-guides.vercel.app/about.html)
