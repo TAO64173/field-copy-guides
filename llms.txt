@@ -23,6 +23,7 @@
 - [Respond to an unfair or retaliatory review](https://field-copy-guides.vercel.app/respond-to-unfair-retaliatory-review-property-manager.html)
 - [Early check-in and late checkout messages](https://field-copy-guides.vercel.app/early-check-in-late-checkout-messages.html): Copy-ready yes/no/fee/not-yet replies with exact times.
 - [Airbnb house rules template](https://field-copy-guides.vercel.app/airbnb-house-rules-template.html): House rules guests actually read.
+- [Airbnb title examples](https://field-copy-guides.vercel.app/airbnb-title-examples.html): Counted title examples under 50 characters, Airbnb's official title guidance, and a five-minute title audit.
 
 ## Etsy guides
 
