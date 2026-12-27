@@ -33,6 +33,7 @@
 - [Etsy title too long?](https://field-copy-guides.vercel.app/etsy-title-too-long.html): What Etsy's own guidance says about title length.
 - [Etsy listing description first paragraph examples](https://field-copy-guides.vercel.app/etsy-listing-description-first-paragraph-examples.html): Opening-paragraph examples for Etsy listings.
 - [Etsy attributes vs tags](https://field-copy-guides.vercel.app/etsy-attributes-vs-tags.html): What to fill where — category attributes vs 13 tags.
+- [How to find the words buyers actually search on Etsy](https://field-copy-guides.vercel.app/how-to-find-words-buyers-search-etsy.html): Evidence-ranked keyword research — Stats search terms, Marketplace Insights (15 free searches/week), buyer language, and a scoring sheet.
 
 ## Support answer consistency
 
