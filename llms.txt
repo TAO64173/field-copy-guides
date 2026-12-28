@@ -24,6 +24,7 @@
 - [Early check-in and late checkout messages](https://field-copy-guides.vercel.app/early-check-in-late-checkout-messages.html): Copy-ready yes/no/fee/not-yet replies with exact times.
 - [Airbnb house rules template](https://field-copy-guides.vercel.app/airbnb-house-rules-template.html): House rules guests actually read.
 - [Airbnb title examples](https://field-copy-guides.vercel.app/airbnb-title-examples.html): Counted title examples under 50 characters, Airbnb's official title guidance, and a five-minute title audit.
+- [Mid-stay check-in message examples](https://field-copy-guides.vercel.app/mid-stay-check-in-message-examples.html): 8 copy-ready examples by stay length, timing after the first night, and Airbnb scheduled quick-reply setup.
 
 ## Etsy guides
 
