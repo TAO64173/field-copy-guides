@@ -25,6 +25,7 @@
 - [Airbnb house rules template](https://field-copy-guides.vercel.app/airbnb-house-rules-template.html): House rules guests actually read.
 - [Airbnb title examples](https://field-copy-guides.vercel.app/airbnb-title-examples.html): Counted title examples under 50 characters, Airbnb's official title guidance, and a five-minute title audit.
 - [Mid-stay check-in message examples](https://field-copy-guides.vercel.app/mid-stay-check-in-message-examples.html): 8 copy-ready examples by stay length, timing after the first night, and Airbnb scheduled quick-reply setup.
+- [How to ask for a 5-star review on Airbnb](https://field-copy-guides.vercel.app/how-to-ask-for-5-star-review-airbnb.html): One honest-review request within 24 hours of checkout, wording for six situations, and phrases that break Airbnb review policy.
 
 ## Etsy guides
 
