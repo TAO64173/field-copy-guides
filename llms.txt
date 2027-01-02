@@ -38,6 +38,7 @@
 - [Etsy attributes vs tags](https://field-copy-guides.vercel.app/etsy-attributes-vs-tags.html): What to fill where — category attributes vs 13 tags.
 - [How to find the words buyers actually search on Etsy](https://field-copy-guides.vercel.app/how-to-find-words-buyers-search-etsy.html): Evidence-ranked keyword research — Stats search terms, Marketplace Insights (15 free searches/week), buyer language, and a scoring sheet.
 - [Gift-intent keywords for high-priced handmade items](https://field-copy-guides.vercel.app/etsy-gift-intent-keywords-high-priced-handmade.html): Milestone/recipient gift phrases that fit 20-character tags, title-vs-tags placement, and a 13-tag allocation example.
+- [Spaced-out letters in Etsy titles (R O S E): do they hurt?](https://field-copy-guides.vercel.app/spaced-out-letters-etsy-titles.html): No official Etsy ban; the certain character/readability costs and where the spaced look still works.
 
 ## Support answer consistency
 
